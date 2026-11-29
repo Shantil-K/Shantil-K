@@ -51,7 +51,7 @@ I also contribute to the wider scene: an **Updates tab** for [webOS Dev Manager]
 
 | Project | What it does |
 |---|---|
-| **[Smart Roster](https://github.com/Shantil-K/smart-roster)** | Plans monthly shifts for a 34-person ops team across 22 brands, explains every coverage gap in plain English, and offers pre-tested one-click fixes. FastAPI, React, TypeScript. |
+| **[Smart Roster](https://github.com/Shantil-K/smart-roster)** · [live](https://smart-roster-qf2a.onrender.com) | Plans monthly shifts for a 34-person ops team across 22 brands, explains every coverage gap in plain English, and offers pre-tested one-click fixes. FastAPI, React, TypeScript. |
 | **[PDF-Kernel](https://github.com/Shantil-K/PDF-Kernel)** | Rust engine for summarising and asking questions about PDFs, with page citations. Falls back between Groq, Gemini and LM Studio, and embeds via a C ABI, stdio JSON or HTTP. |
 | **[Local-AI-Agent-for-SME](https://github.com/Shantil-K/Local-AI-Agent-for-SME)** | Offline, sandboxed agent that answers employee questions from company documents. |
 | **[Decentralized-Blockchain-Voting](https://github.com/Shantil-K/Decentralized-Blockchain-Voting)** | Ethereum voting dApp with Aadhaar-based identity checks and OTP verification. |
