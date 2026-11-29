@@ -1,15 +1,20 @@
-<h1 align="center">Hey, I'm Shantil 👋</h1>
+<a href="https://shantil-k.github.io">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+    <img alt="Shantil Khadatkar: tools for rooted TVs, Android phones and Linux machines" src="assets/banner-light.png">
+  </picture>
+</a>
 
 <p align="center">
-  <b>I root things, then make them better.</b><br>
-  Smart TVs, Android phones, Linux desktops: I build the tools, patches and apps I wish already existed.
+  <b>I root smart TVs, phones and Linux machines, then build the tools I wish they came with.</b><br>
+  Portfolio with screenshots and live demos: <a href="https://shantil-k.github.io"><b>shantil-k.github.io</b></a>
 </p>
 
 <p align="center">
-  <img alt="Location" src="https://img.shields.io/badge/📍-Mumbai,_India-555">
-  <img alt="Open to work" src="https://img.shields.io/badge/status-open_to_work-22c55e">
-  <a href="https://github.com/Shantil-K?tab=repositories"><img alt="Repos" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FShantil-K&query=%24.public_repos&label=public%20repos&color=2f80ed"></a>
-  <img alt="OpenLauncher stars" src="https://img.shields.io/github/stars/Shantil-K/OpenLauncher?label=OpenLauncher%20★&color=ff2d75">
+  <img alt="Location" src="https://img.shields.io/badge/📍-Mumbai,_India-555?style=flat-square">
+  <img alt="Open to work" src="https://img.shields.io/badge/status-open_to_work-22c55e?style=flat-square">
+  <a href="https://github.com/Shantil-K?tab=repositories"><img alt="Repos" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FShantil-K&query=%24.public_repos&label=public%20repos&color=2f80ed&style=flat-square"></a>
+  <img alt="OpenLauncher stars" src="https://img.shields.io/github/stars/Shantil-K/OpenLauncher?label=OpenLauncher%20★&color=ff2d75&style=flat-square">
 </p>
 
 ---
@@ -69,27 +74,27 @@ I'm also following mainline kernel work for the Xiaomi Pad 7 ([uke](https://gith
 ## 🛠️ Tools I reach for
 
 <p>
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000">
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff">
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff">
-  <img alt="Rust" src="https://img.shields.io/badge/Rust-000?logo=rust&logoColor=fff">
-  <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=fff">
-  <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=fff">
-  <img alt="C/C++" src="https://img.shields.io/badge/C%2FC++-00599C?logo=cplusplus&logoColor=fff">
-  <img alt="Shell" src="https://img.shields.io/badge/Shell-4EAA25?logo=gnubash&logoColor=fff">
-  <img alt="SQL" src="https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=fff">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000&style=flat-square">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff&style=flat-square">
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff&style=flat-square">
+  <img alt="Rust" src="https://img.shields.io/badge/Rust-000?logo=rust&logoColor=fff&style=flat-square">
+  <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=fff&style=flat-square">
+  <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=fff&style=flat-square">
+  <img alt="C/C++" src="https://img.shields.io/badge/C%2FC++-00599C?logo=cplusplus&logoColor=fff&style=flat-square">
+  <img alt="Shell" src="https://img.shields.io/badge/Shell-4EAA25?logo=gnubash&logoColor=fff&style=flat-square">
+  <img alt="SQL" src="https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=fff&style=flat-square">
   <br>
-  <img alt="React" src="https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB">
-  <img alt="Tailwind" src="https://img.shields.io/badge/Tailwind-06B6D4?logo=tailwindcss&logoColor=fff">
-  <img alt="Tauri" src="https://img.shields.io/badge/Tauri-24C8DB?logo=tauri&logoColor=fff">
-  <img alt="GTK" src="https://img.shields.io/badge/GTK-7FE719?logo=gtk&logoColor=000">
-  <img alt="Flask" src="https://img.shields.io/badge/Flask-000?logo=flask&logoColor=fff">
-  <img alt="Solidity" src="https://img.shields.io/badge/Solidity-363636?logo=solidity&logoColor=fff">
-  <img alt="Android" src="https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=000">
-  <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=000">
-  <img alt="webOS" src="https://img.shields.io/badge/webOS-A50034?logo=lg&logoColor=fff">
-  <img alt="Cloudflare" src="https://img.shields.io/badge/Cloudflare-F38020?logo=cloudflare&logoColor=fff">
-  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=fff">
+  <img alt="React" src="https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB&style=flat-square">
+  <img alt="Tailwind" src="https://img.shields.io/badge/Tailwind-06B6D4?logo=tailwindcss&logoColor=fff&style=flat-square">
+  <img alt="Tauri" src="https://img.shields.io/badge/Tauri-24C8DB?logo=tauri&logoColor=fff&style=flat-square">
+  <img alt="GTK" src="https://img.shields.io/badge/GTK-7FE719?logo=gtk&logoColor=000&style=flat-square">
+  <img alt="Flask" src="https://img.shields.io/badge/Flask-000?logo=flask&logoColor=fff&style=flat-square">
+  <img alt="Solidity" src="https://img.shields.io/badge/Solidity-363636?logo=solidity&logoColor=fff&style=flat-square">
+  <img alt="Android" src="https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=000&style=flat-square">
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=000&style=flat-square">
+  <img alt="webOS" src="https://img.shields.io/badge/webOS-A50034?logo=lg&logoColor=fff&style=flat-square">
+  <img alt="Cloudflare" src="https://img.shields.io/badge/Cloudflare-F38020?logo=cloudflare&logoColor=fff&style=flat-square">
+  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=fff&style=flat-square">
 </p>
 
 ## 🕒 Recently pushed
@@ -104,6 +109,13 @@ I'm also following mainline kernel work for the Xiaomi Pad 7 ([uke](https://gith
 <!-- RECENT:END -->
 
 <sub>This list updates itself every day from my public repos.</sub>
+
+## 🐍 Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Shantil-K/Shantil-K/output/snake-dark.svg">
+  <img alt="Contribution graph being eaten by a snake" src="https://raw.githubusercontent.com/Shantil-K/Shantil-K/output/snake.svg">
+</picture>
 
 ---
 
