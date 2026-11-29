@@ -55,6 +55,7 @@ I also contribute to the wider scene: an **Updates tab** for [webOS Dev Manager]
 | **[Local-AI-Agent-for-SME](https://github.com/Shantil-K/Local-AI-Agent-for-SME)** | Offline, sandboxed agent that answers employee questions from company documents. |
 | **[Decentralized-Blockchain-Voting](https://github.com/Shantil-K/Decentralized-Blockchain-Voting)** | Ethereum voting dApp with Aadhaar-based identity checks and OTP verification. |
 | **[VibePlay](https://github.com/Shantil-K/VibePlay)** · [live](https://vibeplays.netlify.app) | React and Tailwind music player built on the iTunes Top 50. |
+| **[oracle-dba-youtube-trending](https://github.com/Shantil-K/oracle-dba-youtube-trending)** | Oracle 19c DBA project on 11 countries of YouTube trending data: constraints, indexing, role-based access, password policy, RMAN backups and a crash-recovery drill. |
 | **[YouTube-Music-Analysis-SQL](https://github.com/Shantil-K/YouTube-Music-Analysis-SQL)** | SQL analysis of engagement and content trends from YouTube Data API v3. |
 
 ## 🔧 Hardware
