@@ -14,7 +14,7 @@
   <img alt="Location" src="https://img.shields.io/badge/📍-Mumbai,_India-555?style=flat-square">
   <img alt="Open to work" src="https://img.shields.io/badge/status-open_to_work-22c55e?style=flat-square">
   <a href="https://github.com/Shantil-K?tab=repositories"><img alt="Repos" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FShantil-K&query=%24.public_repos&label=public%20repos&color=2f80ed&style=flat-square"></a>
-  <img alt="OpenLauncher stars" src="https://img.shields.io/github/stars/Shantil-K/OpenLauncher?label=OpenLauncher%20★&color=ff2d75&style=flat-square">
+  <img alt="OpenLauncher stars" src="https://img.shields.io/github/stars/Shantil-K/OpenLauncher?label=OpenLauncher%20%E2%98%85&color=ff2d75&style=flat-square">
 </p>
 
 ---
