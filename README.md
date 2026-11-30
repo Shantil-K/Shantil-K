@@ -100,12 +100,12 @@ I'm also following mainline kernel work for the Xiaomi Pad 7 ([uke](https://gith
 ## 🕒 Recently pushed
 
 <!-- RECENT:START -->
-- **[Linux_Mint_Tweaks](https://github.com/Shantil-K/Linux_Mint_Tweaks)** `Shell`: Personal Repo for my Linux Mint additions <sub>(today)</sub>
-- **[XLibre-autobuilds](https://github.com/Shantil-K/XLibre-autobuilds)**: Builds of Xlibre released every 12 days. for Hotfix manual override building option is there <sub>(4 days ago)</sub>
-- **[OmniSync](https://github.com/Shantil-K/OmniSync)** `Kotlin`: Two-way delta sync for Android over WebDAV/folders, with a root mode and per-note Samsung Notes merge <sub>(12 days ago)</sub>
-- **[LoginKeeper](https://github.com/Shantil-K/LoginKeeper)** `JavaScript`: Backs up and restores app logins (YouTube, Hotstar and other web apps) on rooted LG webOS TVs <sub>(20 days ago)</sub>
-- **[IR-Binder](https://github.com/Shantil-K/IR-Binder)** `JavaScript`: Learn any remote/IR signal on a rooted LG webOS TV and bind it to power, numbers, volume, apps, luna calls... <sub>(20 days ago)</sub>
-- **[DisnOff](https://github.com/Shantil-K/DisnOff)** `JavaScript`: Ad-block patcher for the stock Disney+ app on rooted LG webOS TVs <sub>(20 days ago)</sub>
+- **[job-radar](https://github.com/Shantil-K/job-radar)** `Python`: Daily-updated fresher tech jobs in India (JobSpy + GitHub Actions + Pages) <sub>(today)</sub>
+- **[uke-test-tools](https://github.com/Shantil-K/uke-test-tools)** `Shell`: Test and debugging tools for Linux on the Xiaomi Pad 7 (uke): wake timing, display/TV mode sweeps, log coll... <sub>(today)</sub>
+- **[shantil-k.github.io](https://github.com/Shantil-K/shantil-k.github.io)** `HTML`: Portfolio: tools for rooted TVs, Android phones and Linux machines <sub>(today)</sub>
+- **[G-Sender-with-Servo](https://github.com/Shantil-K/G-Sender-with-Servo)** `C++`: This is an Offline GRBL Controller which is Specifically designed for CNC Plotters Made with Servo as its Z... <sub>(today)</sub>
+- **[LoginKeeper](https://github.com/Shantil-K/LoginKeeper)** `JavaScript`: Backs up and restores app logins (YouTube, Hotstar and other web apps) on rooted LG webOS TVs <sub>(today)</sub>
+- **[android-adb-nativelinux-dashboard](https://github.com/Shantil-K/android-adb-nativelinux-dashboard)** `Python`: A Linux-native GTK dashboard for managing Android devices via ADB and Scrcpy. Features multi-device profile... <sub>(today)</sub>
 <!-- RECENT:END -->
 
 <sub>This list updates itself every day from my public repos.</sub>
