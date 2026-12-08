@@ -16,14 +16,14 @@
   <img alt="OpenLauncher stars" src="https://img.shields.io/github/stars/Shantil-K/OpenLauncher?label=OpenLauncher%20%E2%98%85&color=ff2d75&style=flat-square">
 </p>
 
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-about-dark.png"><img alt="About" src="assets/h-about-light.png" height="46"></picture></h2>
+## 👋 About
 
 - 🎓 B.Tech in Information Technology, **NMIMS MPSTME**, Mumbai (2022–2026)
 - 💼 Interned as an **AI/ML intern at the Airports Authority of India** (OCR for flight progress strips) and an **IT intern at ATNS HR Services** (web, mobile, REST APIs)
 - 📄 Co-author, *Agentic RAG for On-Premise Infrastructure*, **IEEE ETCOM 2025** ([DOI](https://doi.org/10.1109/ETCOM66606.2025.11436668)), and a Springer LNNS paper on [AI-driven smart drainage](https://doi.org/10.1007/978-981-96-5751-3_36)
 - 🔍 Most at home reverse engineering closed apps and devices, then shipping the fix as an open-source tool
 
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-featured-dark.png"><img alt="Featured" src="assets/h-featured-light.png" height="46"></picture></h2>
+## ⭐ Featured
 
 <table>
 <tr>
@@ -64,7 +64,7 @@
 </tr>
 </table>
 
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-webos-dark.png"><img alt="LG webOS TV homebrew" src="assets/h-webos-light.png" height="46"></picture></h2>
+## 📺 LG webOS TV homebrew
 
 Most of my recent work. Everything here runs on rooted LG TVs through the Homebrew Channel.
 
@@ -77,7 +77,7 @@ Most of my recent work. Everything here runs on rooted LG TVs through the Homebr
 
 I also contribute to the wider scene: an **Updates tab** for [webOS Dev Manager](https://github.com/Shantil-K/WebOS-Homebrew-Fork), plus work on the homebrew [apps-repo](https://github.com/Shantil-K/apps-repo), [awesome-webos](https://github.com/Shantil-K/awesome-webos), [youtube-webos](https://github.com/Shantil-K/youtube-webos) and [lg-ipk-download](https://github.com/Shantil-K/lg-ipk-download).
 
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-android-dark.png"><img alt="Android" src="assets/h-android-light.png" height="46"></picture></h2>
+## 🤖 Android
 
 | Project | What it does |
 |---|---|
@@ -87,7 +87,7 @@ I also contribute to the wider scene: an **Updates tab** for [webOS Dev Manager]
 | **[shealth-step-boost](https://github.com/Shantil-K/shealth-step-boost)** | LSPosed module for Samsung Health, built for (friendly) step challenges. |
 | **[GPhoto-Storage-Saver](https://github.com/Shantil-K/GPhoto-Storage-Saver)** | Frees Google Photos quota by re-uploading through a device with free original-quality uploads. |
 
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-linux-dark.png"><img alt="Linux desktop & tablets" src="assets/h-linux-light.png" height="46"></picture></h2>
+## 🐧 Linux desktop & tablets
 
 | Project | What it does |
 |---|---|
@@ -97,7 +97,7 @@ I also contribute to the wider scene: an **Updates tab** for [webOS Dev Manager]
 | **[XLibre-autobuilds](https://github.com/Shantil-K/XLibre-autobuilds)** | Automated XLibre builds every 12 days, with a manual hotfix trigger. |
 | **[Linux_Mint_Tweaks](https://github.com/Shantil-K/Linux_Mint_Tweaks)** | My Mint setup: tweaks, fixes and a clean-install backup and restore kit. |
 
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-ai-dark.png"><img alt="AI, web and data" src="assets/h-ai-light.png" height="46"></picture></h2>
+## 🧠 AI, web and data
 
 | Project | What it does |
 |---|---|
@@ -119,11 +119,11 @@ I also contribute to the wider scene: an **Updates tab** for [webOS Dev Manager]
 
 </details>
 
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-hardware-dark.png"><img alt="Hardware" src="assets/h-hardware-light.png" height="46"></picture></h2>
+## 🔧 Hardware
 
 **[G-Sender-with-Servo](https://github.com/Shantil-K/G-Sender-with-Servo)** is an offline GRBL controller for CNC pen plotters that use a servo for the Z axis. It runs jobs from an SD card with a rotary encoder and LCD, paired with my [GRBL 1.1 servo fork](https://github.com/Shantil-K/GRBL_1.1_Servo).
 
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-tools-dark.png"><img alt="Tools I reach for" src="assets/h-tools-light.png" height="46"></picture></h2>
+## 🛠️ Tools I reach for
 
 <p>
   <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000&style=flat-square">
@@ -149,7 +149,7 @@ I also contribute to the wider scene: an **Updates tab** for [webOS Dev Manager]
   <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=fff&style=flat-square">
 </p>
 
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-recent-dark.png"><img alt="Recently pushed" src="assets/h-recent-light.png" height="46"></picture></h2>
+## 🕒 Recently pushed
 
 <!-- RECENT:START -->
 - **[job-radar](https://github.com/Shantil-K/job-radar)** `Python`: Daily-updated fresher tech jobs in India (JobSpy + GitHub Actions + Pages) <sub>(today)</sub>
@@ -162,7 +162,7 @@ I also contribute to the wider scene: an **Updates tab** for [webOS Dev Manager]
 
 <sub>This list updates itself every day from my public repos.</sub>
 
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-contrib-dark.png"><img alt="Contributions" src="assets/h-contrib-light.png" height="46"></picture></h2>
+## 🐍 Contributions
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Shantil-K/Shantil-K/output/snake-dark.svg">
