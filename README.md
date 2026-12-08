@@ -45,8 +45,8 @@
 <sub>Task manager and system monitor for Linux that reads /proc and /sys directly, so it behaves the same on any distro.</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Shantil-K/HotsOff"><img alt="HotsOff &amp; the Off family screenshot" src="assets/shot-hotsoff.webp"></a>
-<br><b><a href="https://github.com/Shantil-K/HotsOff">HotsOff &amp; the Off family</a></b><br>
+<a href="https://github.com/Shantil-K/OffCore"><img alt="OffCore &amp; the Off apps screenshot" src="assets/shot-offfamily.webp"></a>
+<br><b><a href="https://github.com/Shantil-K/OffCore">OffCore &amp; the Off apps</a></b><br>
 <sub>Patches stock streaming apps on rooted LG TVs to drop ads, upsells and telemetry: Hotstar, Disney+, ZEE5 and HBO Max.</sub>
 </td>
 </tr>
