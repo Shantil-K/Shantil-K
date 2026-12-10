@@ -153,11 +153,11 @@ I also contribute to the wider scene: an **Updates tab** for [webOS Dev Manager]
 
 <!-- RECENT:START -->
 - **[job-radar](https://github.com/Shantil-K/job-radar)** `Python`: Daily-updated fresher tech jobs in India (JobSpy + GitHub Actions + Pages) <sub>(today)</sub>
-- **[shantil-k.github.io](https://github.com/Shantil-K/shantil-k.github.io)** `HTML`: Portfolio: tools for rooted TVs, Android phones and Linux machines <sub>(today)</sub>
-- **[MaxOff](https://github.com/Shantil-K/MaxOff)** `JavaScript`: Ad-block patcher for the stock HBO Max app on rooted LG webOS TVs (built on OffCore, untested) <sub>(yesterday)</sub>
-- **[ZeeOff](https://github.com/Shantil-K/ZeeOff)** `JavaScript`: Ad-block patcher for the stock ZEE5 app on rooted LG webOS TVs (built on OffCore) <sub>(yesterday)</sub>
-- **[DisnOff](https://github.com/Shantil-K/DisnOff)** `JavaScript`: Ad-block patcher for the stock Disney+ app on rooted LG webOS TVs <sub>(yesterday)</sub>
-- **[HotsOff](https://github.com/Shantil-K/HotsOff)** `JavaScript`: Ad-block patcher for the stock Hotstar app on rooted LG webOS TVs <sub>(yesterday)</sub>
+- **[uke-test-tools](https://github.com/Shantil-K/uke-test-tools)** `Shell`: Test and debugging tools for Linux on the Xiaomi Pad 7 (uke): wake timing, display/TV mode sweeps, log coll... <sub>(today)</sub>
+- **[shantil-k.github.io](https://github.com/Shantil-K/shantil-k.github.io)** `HTML`: Portfolio: tools for rooted TVs, Android phones and Linux machines <sub>(yesterday)</sub>
+- **[MaxOff](https://github.com/Shantil-K/MaxOff)** `JavaScript`: Ad-block patcher for the stock HBO Max app on rooted LG webOS TVs (built on OffCore, untested) <sub>(2 days ago)</sub>
+- **[ZeeOff](https://github.com/Shantil-K/ZeeOff)** `JavaScript`: Ad-block patcher for the stock ZEE5 app on rooted LG webOS TVs (built on OffCore) <sub>(2 days ago)</sub>
+- **[DisnOff](https://github.com/Shantil-K/DisnOff)** `JavaScript`: Ad-block patcher for the stock Disney+ app on rooted LG webOS TVs <sub>(2 days ago)</sub>
 <!-- RECENT:END -->
 
 <sub>This list updates itself every day from my public repos.</sub>
