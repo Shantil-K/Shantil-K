@@ -153,11 +153,11 @@ I also contribute to the wider scene: an **Updates tab** for [webOS Dev Manager]
 
 <!-- RECENT:START -->
 - **[job-radar](https://github.com/Shantil-K/job-radar)** `Python`: Daily-updated fresher tech jobs in India (JobSpy + GitHub Actions + Pages) <sub>(today)</sub>
-- **[android-rom-porting-guide](https://github.com/Shantil-K/android-rom-porting-guide)** `Makefile`: In-depth guide to porting LineageOS/AOSP-based ROMs to unsupported Android devices (Samsung Galaxy A50s / E... <sub>(today)</sub>
-- **[uke-test-tools](https://github.com/Shantil-K/uke-test-tools)** `Shell`: Test and debugging tools for Linux on the Xiaomi Pad 7 (uke): wake timing, display/TV mode sweeps, log coll... <sub>(today)</sub>
-- **[shantil-k.github.io](https://github.com/Shantil-K/shantil-k.github.io)** `HTML`: Portfolio: tools for rooted TVs, Android phones and Linux machines <sub>(3 days ago)</sub>
-- **[MaxOff](https://github.com/Shantil-K/MaxOff)** `JavaScript`: Ad-block patcher for the stock HBO Max app on rooted LG webOS TVs (built on OffCore, untested) <sub>(3 days ago)</sub>
-- **[ZeeOff](https://github.com/Shantil-K/ZeeOff)** `JavaScript`: Ad-block patcher for the stock ZEE5 app on rooted LG webOS TVs (built on OffCore) <sub>(3 days ago)</sub>
+- **[android-rom-porting-guide](https://github.com/Shantil-K/android-rom-porting-guide)** `Makefile`: In-depth guide to porting LineageOS/AOSP-based ROMs to unsupported Android devices (Samsung Galaxy A50s / E... <sub>(yesterday)</sub>
+- **[uke-test-tools](https://github.com/Shantil-K/uke-test-tools)** `Shell`: Test and debugging tools for Linux on the Xiaomi Pad 7 (uke): wake timing, display/TV mode sweeps, log coll... <sub>(yesterday)</sub>
+- **[shantil-k.github.io](https://github.com/Shantil-K/shantil-k.github.io)** `HTML`: Portfolio: tools for rooted TVs, Android phones and Linux machines <sub>(4 days ago)</sub>
+- **[MaxOff](https://github.com/Shantil-K/MaxOff)** `JavaScript`: Ad-block patcher for the stock HBO Max app on rooted LG webOS TVs (built on OffCore, untested) <sub>(4 days ago)</sub>
+- **[ZeeOff](https://github.com/Shantil-K/ZeeOff)** `JavaScript`: Ad-block patcher for the stock ZEE5 app on rooted LG webOS TVs (built on OffCore) <sub>(4 days ago)</sub>
 <!-- RECENT:END -->
 
 <sub>This list updates itself every day from my public repos.</sub>
