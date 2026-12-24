@@ -153,11 +153,11 @@ I also contribute to the wider scene: an **Updates tab** for [webOS Dev Manager]
 
 <!-- RECENT:START -->
 - **[job-radar](https://github.com/Shantil-K/job-radar)** `Python`: Daily-updated fresher tech jobs in India (JobSpy + GitHub Actions + Pages) <sub>(today)</sub>
-- **[Obtainit](https://github.com/Shantil-K/Obtainit)** `Rust`: Simply Obtainium for Windows and Linux, with backend of Lifter and Material 3 UI <sub>(9 days ago)</sub>
-- **[XLibre-autobuilds](https://github.com/Shantil-K/XLibre-autobuilds)**: Builds of Xlibre released every 12 days. for Hotfix manual override building option is there <sub>(9 days ago)</sub>
-- **[uke-test-tools](https://github.com/Shantil-K/uke-test-tools)** `Shell`: Test and debugging tools for Linux on the Xiaomi Pad 7 (uke): wake timing, display/TV mode sweeps, log coll... <sub>(10 days ago)</sub>
-- **[android-rom-porting-guide](https://github.com/Shantil-K/android-rom-porting-guide)** `Makefile`: In-depth guide to porting LineageOS/AOSP-based ROMs to unsupported Android devices (Samsung Galaxy A50s / E... <sub>(11 days ago)</sub>
-- **[shantil-k.github.io](https://github.com/Shantil-K/shantil-k.github.io)** `HTML`: Portfolio: tools for rooted TVs, Android phones and Linux machines <sub>(14 days ago)</sub>
+- **[Obtainit](https://github.com/Shantil-K/Obtainit)** `Rust`: Simply Obtainium for Windows and Linux, with backend of Lifter and Material 3 UI <sub>(10 days ago)</sub>
+- **[XLibre-autobuilds](https://github.com/Shantil-K/XLibre-autobuilds)**: Builds of Xlibre released every 12 days. for Hotfix manual override building option is there <sub>(10 days ago)</sub>
+- **[uke-test-tools](https://github.com/Shantil-K/uke-test-tools)** `Shell`: Test and debugging tools for Linux on the Xiaomi Pad 7 (uke): wake timing, display/TV mode sweeps, log coll... <sub>(11 days ago)</sub>
+- **[android-rom-porting-guide](https://github.com/Shantil-K/android-rom-porting-guide)** `Makefile`: In-depth guide to porting LineageOS/AOSP-based ROMs to unsupported Android devices (Samsung Galaxy A50s / E... <sub>(12 days ago)</sub>
+- **[shantil-k.github.io](https://github.com/Shantil-K/shantil-k.github.io)** `HTML`: Portfolio: tools for rooted TVs, Android phones and Linux machines <sub>(15 days ago)</sub>
 <!-- RECENT:END -->
 
 <sub>This list updates itself every day from my public repos.</sub>
