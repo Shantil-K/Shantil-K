@@ -153,11 +153,11 @@ I also contribute to the wider scene: an **Updates tab** for [webOS Dev Manager]
 
 <!-- RECENT:START -->
 - **[job-radar](https://github.com/Shantil-K/job-radar)** `Python`: Daily-updated fresher tech jobs in India (JobSpy + GitHub Actions + Pages) <sub>(today)</sub>
-- **[XLibre-autobuilds](https://github.com/Shantil-K/XLibre-autobuilds)**: Builds of Xlibre released every 12 days. for Hotfix manual override building option is there <sub>(today)</sub>
-- **[ZeeOff](https://github.com/Shantil-K/ZeeOff)** `JavaScript`: Ad-block patcher for the stock ZEE5 app on rooted LG webOS TVs (built on OffCore) <sub>(today)</sub>
-- **[HotsOff](https://github.com/Shantil-K/HotsOff)** `JavaScript`: Ad-block patcher for the stock Hotstar app on rooted LG webOS TVs <sub>(today)</sub>
-- **[Obtainit](https://github.com/Shantil-K/Obtainit)** `Rust`: Simply Obtainium for Windows and Linux, with backend of Lifter and Material 3 UI <sub>(11 days ago)</sub>
-- **[uke-test-tools](https://github.com/Shantil-K/uke-test-tools)** `Shell`: Test and debugging tools for Linux on the Xiaomi Pad 7 (uke): wake timing, display/TV mode sweeps, log coll... <sub>(12 days ago)</sub>
+- **[XLibre-autobuilds](https://github.com/Shantil-K/XLibre-autobuilds)**: Builds of Xlibre released every 12 days. for Hotfix manual override building option is there <sub>(yesterday)</sub>
+- **[ZeeOff](https://github.com/Shantil-K/ZeeOff)** `JavaScript`: Ad-block patcher for the stock ZEE5 app on rooted LG webOS TVs (built on OffCore) <sub>(yesterday)</sub>
+- **[HotsOff](https://github.com/Shantil-K/HotsOff)** `JavaScript`: Ad-block patcher for the stock Hotstar app on rooted LG webOS TVs <sub>(yesterday)</sub>
+- **[Obtainit](https://github.com/Shantil-K/Obtainit)** `Rust`: Simply Obtainium for Windows and Linux, with backend of Lifter and Material 3 UI <sub>(12 days ago)</sub>
+- **[uke-test-tools](https://github.com/Shantil-K/uke-test-tools)** `Shell`: Test and debugging tools for Linux on the Xiaomi Pad 7 (uke): wake timing, display/TV mode sweeps, log coll... <sub>(13 days ago)</sub>
 <!-- RECENT:END -->
 
 <sub>This list updates itself every day from my public repos.</sub>
