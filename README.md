@@ -153,11 +153,11 @@ I also contribute to the wider scene: an **Updates tab** for [webOS Dev Manager]
 
 <!-- RECENT:START -->
 - **[job-radar](https://github.com/Shantil-K/job-radar)** `Python`: Daily-updated fresher tech jobs in India (JobSpy + GitHub Actions + Pages) <sub>(today)</sub>
-- **[XLibre-autobuilds](https://github.com/Shantil-K/XLibre-autobuilds)**: Builds of Xlibre released every 12 days. for Hotfix manual override building option is there <sub>(2 days ago)</sub>
-- **[ZeeOff](https://github.com/Shantil-K/ZeeOff)** `JavaScript`: Ad-block patcher for the stock ZEE5 app on rooted LG webOS TVs (built on OffCore) <sub>(2 days ago)</sub>
-- **[HotsOff](https://github.com/Shantil-K/HotsOff)** `JavaScript`: Ad-block patcher for the stock Hotstar app on rooted LG webOS TVs <sub>(2 days ago)</sub>
-- **[Obtainit](https://github.com/Shantil-K/Obtainit)** `Rust`: Simply Obtainium for Windows and Linux, with backend of Lifter and Material 3 UI <sub>(13 days ago)</sub>
-- **[uke-test-tools](https://github.com/Shantil-K/uke-test-tools)** `Shell`: Test and debugging tools for Linux on the Xiaomi Pad 7 (uke): wake timing, display/TV mode sweeps, log coll... <sub>(14 days ago)</sub>
+- **[Linux_Mint_Tweaks](https://github.com/Shantil-K/Linux_Mint_Tweaks)** `Shell`: Personal Repo for my Linux Mint additions <sub>(today)</sub>
+- **[stremio-libmpv2](https://github.com/Shantil-K/stremio-libmpv2)** `Shell`: Stremio .deb packages for Linux Mint and Ubuntu, compiled automatically against libmpv2 <sub>(today)</sub>
+- **[XLibre-autobuilds](https://github.com/Shantil-K/XLibre-autobuilds)**: Builds of Xlibre released every 12 days. for Hotfix manual override building option is there <sub>(3 days ago)</sub>
+- **[ZeeOff](https://github.com/Shantil-K/ZeeOff)** `JavaScript`: Ad-block patcher for the stock ZEE5 app on rooted LG webOS TVs (built on OffCore) <sub>(3 days ago)</sub>
+- **[HotsOff](https://github.com/Shantil-K/HotsOff)** `JavaScript`: Ad-block patcher for the stock Hotstar app on rooted LG webOS TVs <sub>(3 days ago)</sub>
 <!-- RECENT:END -->
 
 <sub>This list updates itself every day from my public repos.</sub>
